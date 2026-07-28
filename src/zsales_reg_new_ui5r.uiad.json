@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Sales Register",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Sales Register New"
+  },
+  "ui5AppDetails": {
+    "appId": "zsalesregnew.zsalesregnew"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_DB0CE517F4765431611519AD6B443828700FC8AD_TM",
+    "semanticObject": "zsales_reg_new",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_DB0CE517F4765431611519AD6B443828700FC8AD_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Sales Register New",
+        "subtitle": "App"
+      }
+    }
+  ]
+}
